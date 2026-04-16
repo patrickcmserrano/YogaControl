@@ -1,8 +1,9 @@
 [Desktop Entry]
 Name=ThinkPad Control
-Comment=Controle de Energia e Hardware
-Exec=/home/patricks/scripts/kcontrol.sh
+Comment=Painel de Hardware
+Exec=bash /home/patricks/scripts/kcontrol.sh
 Icon=preferences-system-power-management
 Terminal=false
 Type=Application
 Categories=Settings;System;
+StartupNotify=true
