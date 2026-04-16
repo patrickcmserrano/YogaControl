@@ -1,9 +1,43 @@
 [Desktop Entry]
 Name=ThinkPad Control
-Comment=Painel de Hardware
+Comment=Painel de Hardware e Energia
 Exec=bash /home/patricks/scripts/kcontrol.sh
 Icon=preferences-system-power-management
 Terminal=false
 Type=Application
 Categories=Settings;System;
 StartupNotify=true
+
+Actions=Perf;Mid;Eco;FanZero;FanMed;FanMax;Lock;Open;
+
+[Desktop Action Perf]
+Name=🚀 Performance Máxima
+Exec=sudo /home/patricks/scripts/toggle_energy.sh
+
+[Desktop Action Mid]
+Name=🔋 Equilibrado (1.8GHz)
+Exec=sudo /home/patricks/scripts/energy_mid.sh
+
+[Desktop Action Eco]
+Name=📉 Economia (800MHz)
+Exec=sudo /home/patricks/scripts/toggle_energy.sh
+
+[Desktop Action FanZero]
+Name=🔇 Ventoinha: DESLIGAR
+Exec=sudo /home/patricks/scripts/fan-toggle.sh 0
+
+[Desktop Action FanMed]
+Name=🌬️ Ventoinha: MÉDIA
+Exec=sudo /home/patricks/scripts/fan-toggle.sh 4
+
+[Desktop Action FanMax]
+Name=🌪️ Ventoinha: MÁXIMA
+Exec=sudo /home/patricks/scripts/fan-toggle.sh full-speed
+
+[Desktop Action Lock]
+Name=🔒 MODO 4G (Bloquear Dados)
+Exec=sudo /home/patricks/scripts/lock_data.sh
+
+[Desktop Action Open]
+Name=🔓 MODO WIFI (Liberar Dados)
+Exec=sudo /home/patricks/scripts/unlock_data.sh
